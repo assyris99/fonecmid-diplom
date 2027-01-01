@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="be68a51b-fa2c-4798-b55f-c27a56ac8f2f">
+  <name>ВКМ_ДобавленныеОбъекты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Добавленные объекты</value>
+  </synonym>
+  <comment>Дипломный Нетология. Бондарь Богдан</comment>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Catalog.ДоговорыКонтрагентов</content>
+</mdclass:Subsystem>
