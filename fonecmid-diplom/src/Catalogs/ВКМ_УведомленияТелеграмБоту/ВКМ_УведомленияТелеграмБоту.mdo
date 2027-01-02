@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31b04674-4c4e-4d3c-a429-505d98ad7551">
+  <producedTypes>
+    <objectType typeId="65f5076e-cb76-41ed-b831-8d755cb0bf16" valueTypeId="44572140-b13b-4c40-9efd-447940a2b3d2"/>
+    <refType typeId="c6431052-cd0f-482b-afcd-05621f83fa75" valueTypeId="0440f81a-bb1c-4623-a2b6-62beca7a7664"/>
+    <selectionType typeId="4c5736c5-11a8-4e5b-99d8-bdf99a405ee1" valueTypeId="13a49e6c-614f-43b2-9c49-ac8e905649c6"/>
+    <listType typeId="a5dba24b-f7e6-4f1f-a120-d3cef25f183d" valueTypeId="a79f3a50-60cf-4c42-8690-fa993bd0422c"/>
+    <managerType typeId="548880e8-45f8-48b6-a107-2450d5ec46a0" valueTypeId="cc497f7b-58a5-4792-8197-93dc9d438dde"/>
+  </producedTypes>
+  <name>ВКМ_УведомленияТелеграмБоту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграм боту</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление ТГ боту</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="1e3b07c0-a12f-4db4-ba58-bb4fb20f3b21">
+    <name>ВКМ_ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
